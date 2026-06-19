@@ -1,0 +1,10 @@
+# Convenience pin file for running BOTH server and client locally.
+# For library use prefer the extras in pyproject.toml:
+#   pip install -e ".[server,client,dev]"
+numpy>=1.23
+aiohttp>=3.9          # server
+sounddevice>=0.4      # client mic/playback
+websocket-client>=1.6 # client streaming
+# Optional learned backend (large, GPU-friendly) — uncomment to enable:
+# deepfilternet>=0.5
+# torch>=2.0
